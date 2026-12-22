@@ -34,4 +34,4 @@ one single grey-blue blanket (the star prop), lamp warm key light, deep-blue sha
 - **Captions:** 1 word at a time, white heavy sans + black outline, centred ~71% height.
 - **Sound:** playful-tense music bed −15 dB under voice; SFX per shot above; final loudnorm −14 LUFS.
 - **Facts:** none to check (fictional comedy situation; numbers are story-internal).
-- **Gate 4:** user approves script + this shot list before voice (Phase 5) or images (Phase 6).
+- **Gate 4: PASSED** — user approved with the condition "nothing Indian, global audience" (audit: no Indian-specific terms anywhere).

@@ -25,8 +25,8 @@
 - [x] **Phase 3 — Reference study** — transcripts analysed; contact sheets + 24 frames
       extracted and visually verified (see STYLE.md §1–§3); local-only under `frames/` (git-ignored)
 - [x] **Gate 3 — AROX v2 detailed look selected by user** (option 2; detailed robe/rings/orb kept — see STYLE.md §4)
-- [x] **Phase 4 — Script & storyboard DRAFT** (`script.txt` 116 words ≈36–39 s + `storyboard.md` 10 shots; no facts to check) — **awaiting Gate 4 user approval**
-- [ ] **Phase 5 — Voice test (10 s) → full voice + word timestamps**
+- [x] **Phase 4 — Script & storyboard DRAFT** (`script.txt` 116 words ≈36–39 s + `storyboard.md` 10 shots; no facts to check) — **Gate 4 PASSED** (user confirmed: nothing Indian, global audience; audit found zero Indian-specific terms)
+- [ ] **Phase 5 — Voice test (10 s) → full voice + word timestamps** — IN PROGRESS: Kokoro model download blocked in this sandbox (release-assets host unreachable), so the test/full narration uses the platform voice audition as fallback; on the user's own machine the skill's local Kokoro path remains the default
 - [ ] **Phase 6 — Set images** (apartment living room, 3 angles, empty; night version in code)
 - [ ] **Phase 7 — Build 15–20 s demo** (HyperFrames + `stills.js` + `drawAROX`)
 - [ ] **Phase 8 — Critic pass + compare.jpg + honest score** → **Gate 6: user approves demo**
