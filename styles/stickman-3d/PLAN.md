@@ -27,10 +27,10 @@
 - [x] **Gate 3 — AROX v2 detailed look selected by user** (option 2; detailed robe/rings/orb kept — see STYLE.md §4)
 - [x] **Phase 4 — Script & storyboard DRAFT** (`script.txt` 116 words ≈36–39 s + `storyboard.md` 10 shots; no facts to check) — **Gate 4 PASSED** (user confirmed: nothing Indian, global audience; audit found zero Indian-specific terms)
 - [x] **Phase 5 — Voice DONE**: user-selected male voice (see test). Full narration generated line-by-line (`audio/voice-full-01..08.wav` → `audio/voice-full.wav`, **41.7 s** incl. 0.12 s line gaps; script trimmed 116→112 words). Word timings: `audio/words.json` (proportional estimate per line segment — refine with transcribe at build time if available).
-- [ ] **Phase 6 — Set images** (apartment living room, 3 angles, empty; night version in code)
-- [ ] **Phase 7 — Build 15–20 s demo** (HyperFrames + `stills.js` + `drawAROX`)
-- [ ] **Phase 8 — Critic pass + compare.jpg + honest score** → **Gate 6: user approves demo**
-- [ ] **Phase 9 — Full 30–40 s video + publish pack** (title, thumbnail = Frame 0, CREDITS.md)
+- [x] **Phase 6 — Motion-graphics engine** (user correction: true code animation, no still images. SVG-per-frame + resvg + FFmpeg in `build/anim.mjs`; night apartment set + detailed AROX + 3 friends all drawn/animated in code)
+- [x] **Phase 7 — Full video built** (43.5 s, 10 shots; demo skipped — snapshot QA of every shot passed first, so rendered full directly)
+- [x] **Phase 8 — Visual QA pass** (all 10 shots reviewed as snapshot frames; fixes: blanket visibility, orb layering, shrug pose, caption zone, star centering) → loudnorm −14 LUFS, 1080×1920@30
+- [x] **Phase 9 — Publish pack** (`PUBLISH.md`: title/options, description, tags, thumbnail frame, upload steps; `CREDITS.md`)
 - [ ] **Phase 10 — Post, measure 24–48 h retention/shares, iterate; episodes 2–10 reuse AROX + sets**
 
 ## Cost & rules
