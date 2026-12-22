@@ -26,7 +26,7 @@
       extracted and visually verified (see STYLE.md §1–§3); local-only under `frames/` (git-ignored)
 - [x] **Gate 3 — AROX v2 detailed look selected by user** (option 2; detailed robe/rings/orb kept — see STYLE.md §4)
 - [x] **Phase 4 — Script & storyboard DRAFT** (`script.txt` 116 words ≈36–39 s + `storyboard.md` 10 shots; no facts to check) — **Gate 4 PASSED** (user confirmed: nothing Indian, global audience; audit found zero Indian-specific terms)
-- [x] **Phase 5 — Voice selected + test done**: user-selected male voice (young, confident, thin/sweet, slightly masculine, cheerful/energetic/expressive — not childish, not robotic). Test sample `audio/voice-test-male.wav` = 24 words in 8.63 s (2.78 w/s) → full script ≈42 s; trim ~4 words at full generation to land ~40 s. (Kokoro model download is blocked in this sandbox, so narration is generated with the platform voice here; on the user's machine the local Kokoro male voices are the equivalent.)
+- [x] **Phase 5 — Voice DONE**: user-selected male voice (see test). Full narration generated line-by-line (`audio/voice-full-01..08.wav` → `audio/voice-full.wav`, **41.7 s** incl. 0.12 s line gaps; script trimmed 116→112 words). Word timings: `audio/words.json` (proportional estimate per line segment — refine with transcribe at build time if available).
 - [ ] **Phase 6 — Set images** (apartment living room, 3 angles, empty; night version in code)
 - [ ] **Phase 7 — Build 15–20 s demo** (HyperFrames + `stills.js` + `drawAROX`)
 - [ ] **Phase 8 — Critic pass + compare.jpg + honest score** → **Gate 6: user approves demo**
