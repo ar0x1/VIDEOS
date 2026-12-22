@@ -25,7 +25,7 @@
 - [x] **Phase 3 — Reference study** — transcripts analysed; contact sheets + 24 frames
       extracted and visually verified (see STYLE.md §1–§3); local-only under `frames/` (git-ignored)
 - [x] **Gate 3 — AROX v2 detailed look selected by user** (option 2; detailed robe/rings/orb kept — see STYLE.md §4)
-- [ ] **Phase 4 — Script & storyboard** (~90–120 words for 30–40 s; shot list; fact-check)
+- [x] **Phase 4 — Script & storyboard DRAFT** (`script.txt` 116 words ≈36–39 s + `storyboard.md` 10 shots; no facts to check) — **awaiting Gate 4 user approval**
 - [ ] **Phase 5 — Voice test (10 s) → full voice + word timestamps**
 - [ ] **Phase 6 — Set images** (apartment living room, 3 angles, empty; night version in code)
 - [ ] **Phase 7 — Build 15–20 s demo** (HyperFrames + `stills.js` + `drawAROX`)
