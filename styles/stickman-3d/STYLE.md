@@ -1,6 +1,6 @@
 # STYLE.md — ar0x (Stickman in 3D Sets, AROX adaptation)
 
-> Status: **Draft v1.1 — frame-verified, awaiting Gate 3 approval of the AROX v2 look.**
+> Status: **Draft v1.2 — frame-verified. AROX v2 DETAILED character selected by user 2026-12-22 (`assets/characters/arox-v2-detailed.png`, option 2). Gate 3 visual approved.**
 > Based on the skill's tested guide (`.agents/skills/copy-3d-style/references/styles/stickman.md`,
 > author's tested score 8/10) + **measured study of the 3 actual reference videos** (below).
 > Rule: copy the *style* only. AROX, side characters, sets and stories are our own.
@@ -53,26 +53,33 @@ deadpan payoff. AROX is *inside* the story as the MC it happens to.
 
 ## 4. Brand MC — AROX v2 Character Bible (in-video version)
 
-Logo art (`assets/characters/arox-original.png`) stays premium/detailed. In videos AROX uses
-this simplified code-animatable version, built once as `drawAROX(pose, emote, position)`:
+Source art: user original (`assets/characters/arox-original.png`). **Locked in-video design:
+the DETAILED AROX selected by the user (`assets/characters/arox-v2-detailed.png`)** — full flowing
+robe, rings, orb, chains and layered sleeves kept detailed (user explicitly rejected over-simplifying).
+Production implication: a character this detailed is built per-shot (generated images using the v2
+art as the standing character reference, Zelva/Zack-style recipe) with code adding camera moves,
+glow/particles/captions — not pure code-drawn stick limbs. Small acting beats use image pairs
+(same framing, expression/pose change) dissolved in code.
 
 | Element | v2 spec |
 |---|---|
-| Head | Glossy black sphere/oval (~45% of total height), dark outline, **purple rim-light arc** on one side (separates from dark *and* bright sets) |
+| Head | Glossy black sphere head, dark outline, **purple rim-light arc** on one side (separates from dark *and* bright sets); rings extend well beyond the head |
 | Face | **Glowing purple 4-point star** centred on face = expression system: calm star / shrunk-split dots (surprised) / tilted star (annoyed) / spinning star (excited) / dim star (sad) + floating emotes (!, ?, sweat drop, Z) |
-| Rings | **Two thin planet rings** tilted around head, lavender-purple, always slowly rotating — speed = emotion. Signature motion |
-| Body | Simplified cloak: tapered trapezoid robe, near-black, single purple trim line, small diamond chest pendant. Logo's fine chains/folds removed |
-| Arms | Tapered sleeve-arms from shoulders, rounded ends, no fingers. Poses: point, arms-up shrug (signature ending), sleeve-to-forehead |
-| Lower body | **Floats, no legs:** tapered robe bottom, soft purple glow beneath, contact shadow blob, gentle bobbing = brand movement |
-| Prop | Small purple planet orb with mini ring floating by his side in some scenes; glows when he uses "cosmic logic" |
-| Scale | ~0.30 frame height at sofa depth, ~0.45 foreground close-up |
+| Rings | **Two thin planet rings** tilted around head, lavender-purple — slowly rotating in code overlays where possible; ring spread/tilt sells emotion. Signature motion |
+| Body | **Detailed layered robe kept:** black/white/purple flowing robe with pointed collar, silver-purple trim, diamond pendant, hanging chains and long ribbon strips (clean readable shapes, as in selected art) |
+| Arms | Wide layered sleeves with elegant dark hands. Poses per shot: presenting orb, point, arms-up shrug (signature ending), sleeve-to-forehead |
+| Lower body | **Floats, no legs:** pointed flowing robe hem, soft purple glow beneath, contact shadow blob, gentle bobbing = brand movement |
+| Prop | Small glowing purple planet orb with mini ring, held/floating by his hand — signature prop, present in most scenes |
+| Scale | Foreground hero ≈ 0.45–0.60 of frame height including rings/ribbons; mid-ground ≈ 0.30 |
 | Palette | Body `#12141c`, glow `#a855f7`, rim `#d8c4ff`, star white→purple core |
 
 **Hard rules:** (1) AROX in Frame 0 every video, recognisable in <1 s. (2) Same proportions/
 colours/rings every episode — only pose, star-expression, ring speed, situation change.
 (3) Side humans = normal guide stickmen (white head, bean body, stick limbs); AROX is the
 only cosmic character. (4) Signature ending: deadpan shrug to camera, rings slow.
-(5) Design changes happen in this bible once, then freeze.
+(5) Design changes happen in this bible once, then freeze. (6) Every AROX shot image is generated
+with `arox-v2-detailed.png` as reference + the same character prompt block (sphere head, star face,
+twin rings, layered black-purple robe, chains/ribbons, floating hem, purple orb) so he stays identical.
 
 ## 5. Captions / voice / sound (English, guide defaults)
 
@@ -98,5 +105,7 @@ only cosmic character. (4) Signature ending: deadpan shrug to camera, rings slow
 
 ## Gate
 
-- [ ] **Gate 3:** User approves AROX v2 look (§4) → then generate AROX v2 character sheet
-      for visual approval, then Phase 4 script: "Winter night — one blanket, four friends".
+- [x] **Gate 3 visual: PASSED** — user selected the detailed AROX v2 (`arox-v2-detailed.png`, option 2)
+      on 2026-12-22 and asked for the detailed treatment "in style".
+- [ ] Next: Phase 4 script — "Winter night — one blanket, four friends" (AROX version),
+      then per-shot image prompts using the v2 art as standing reference.

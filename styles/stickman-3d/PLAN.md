@@ -1,6 +1,6 @@
 # First Video Plan — ar0x (Stickman in 3D Sets, Brand MC = AROX)
 
-> Status: **Phase 3 frame study DONE. Gate 3 (AROX v2 approval) is the current gate.**
+> Status: **Phase 3 DONE. Gate 3 visual PASSED — detailed AROX v2 selected (`assets/characters/arox-v2-detailed.png`). Next: Phase 4 script.**
 > Skill: `.agents/skills/copy-3d-style/` → guide `references/styles/stickman.md`
 > Note: earlier draft files lived on a merged branch uncommitted and were lost in the
 > branch reset; this file + STYLE.md + CHANNEL-SETUP.md are restored on this branch
@@ -24,7 +24,7 @@
       yt-dlp, Pillow in test venv)
 - [x] **Phase 3 — Reference study** — transcripts analysed; contact sheets + 24 frames
       extracted and visually verified (see STYLE.md §1–§3); local-only under `frames/` (git-ignored)
-- [ ] **Gate 3 — User approves AROX v2 look (STYLE.md §4)** → character sheet generation
+- [x] **Gate 3 — AROX v2 detailed look selected by user** (option 2; detailed robe/rings/orb kept — see STYLE.md §4)
 - [ ] **Phase 4 — Script & storyboard** (~90–120 words for 30–40 s; shot list; fact-check)
 - [ ] **Phase 5 — Voice test (10 s) → full voice + word timestamps**
 - [ ] **Phase 6 — Set images** (apartment living room, 3 angles, empty; night version in code)
