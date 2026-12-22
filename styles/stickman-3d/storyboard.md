@@ -32,6 +32,7 @@ one single grey-blue blanket (the star prop), lamp warm key light, deep-blue sha
 - **Code animation (HyperFrames `stills.js`):** slow push-in per shot, zoom-blur into shot 6,
   glow pulse on orb (shot 6–7), blue-tint cold vs orange warm split (shot 7), captions word-synced.
 - **Captions:** 1 word at a time, white heavy sans + black outline, centred ~71% height.
+- **Voice (locked):** user-selected young confident male, thin/sweet with a slight masculine tone, cheerful/energetic/expressive (test: `audio/voice-test-male.wav`, 2.78 w/s → trim ~4 words for ~40 s full runtime).
 - **Sound:** playful-tense music bed −15 dB under voice; SFX per shot above; final loudnorm −14 LUFS.
 - **Facts:** none to check (fictional comedy situation; numbers are story-internal).
 - **Gate 4: PASSED** — user approved with the condition "nothing Indian, global audience" (audit: no Indian-specific terms anywhere).
